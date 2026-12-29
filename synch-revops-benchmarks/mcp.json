@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "synch-revops-benchmarks": {
+      "url": "https://revops.synchgtm.com/mcp"
+    }
+  }
+}
