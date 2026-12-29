@@ -1,0 +1,22 @@
+{
+  "name": "synch",
+  "owner": {
+    "name": "Synch",
+    "email": "paul@synchgtm.com"
+  },
+  "metadata": {
+    "description": "Connectors from Synch for B2B go-to-market teams."
+  },
+  "plugins": [
+    {
+      "name": "synch-ai-visibility-check",
+      "source": "synch-ai-visibility-check",
+      "description": "Shows how often AI assistants name a company when buyers ask about its category, who they name instead, and what to do about it."
+    },
+    {
+      "name": "synch-revops-benchmarks",
+      "source": "synch-revops-benchmarks",
+      "description": "Compares a B2B company's pipeline, sales team, SaaS and forecast numbers with published benchmarks, and names the report behind every figure."
+    }
+  ]
+}
