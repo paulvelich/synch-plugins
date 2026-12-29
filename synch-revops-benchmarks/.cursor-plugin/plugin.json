@@ -1,0 +1,19 @@
+{
+  "name": "synch-revops-benchmarks",
+  "description": "Compares a B2B company's pipeline, sales team, SaaS and forecast numbers with published benchmarks, and names the report behind every figure.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Synch",
+    "email": "paul@synchgtm.com"
+  },
+  "homepage": "https://revops.synchgtm.com",
+  "repository": "https://github.com/paulvelich/synch-plugins",
+  "keywords": [
+    "revops",
+    "sales benchmarks",
+    "pipeline",
+    "saas metrics",
+    "b2b"
+  ],
+  "logo": "https://revops.synchgtm.com/icon-512.png"
+}
