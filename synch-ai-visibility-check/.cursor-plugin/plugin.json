@@ -1,0 +1,19 @@
+{
+  "name": "synch-ai-visibility-check",
+  "description": "Shows how often AI assistants name a company when buyers ask about its category, who they name instead, and what to do about it.",
+  "version": "0.2.4",
+  "author": {
+    "name": "Synch",
+    "email": "paul@synchgtm.com"
+  },
+  "homepage": "https://visibility.synchgtm.com",
+  "repository": "https://github.com/paulvelich/synch-plugins",
+  "keywords": [
+    "ai visibility",
+    "ai search",
+    "geo",
+    "marketing",
+    "b2b"
+  ],
+  "logo": "https://visibility.synchgtm.com/icon-512.png"
+}
