@@ -1,5 +1,6 @@
 {
   "name": "synch-ai-visibility-check",
+  "displayName": "Synch AI Visibility Check",
   "description": "Shows how often AI assistants name a company when buyers ask about its category, who they name instead, and what to do about it.",
   "version": "0.2.4",
   "author": {
@@ -15,5 +16,6 @@
     "marketing",
     "b2b"
   ],
-  "logo": "https://visibility.synchgtm.com/icon-512.png"
+  "logo": "https://visibility.synchgtm.com/icon-512.png",
+  "license": "MIT"
 }
