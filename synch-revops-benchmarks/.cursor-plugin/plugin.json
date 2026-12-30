@@ -1,5 +1,6 @@
 {
   "name": "synch-revops-benchmarks",
+  "displayName": "Synch RevOps Benchmarks",
   "description": "Compares a B2B company's pipeline, sales team, SaaS and forecast numbers with published benchmarks, and names the report behind every figure.",
   "version": "0.1.0",
   "author": {
@@ -15,5 +16,6 @@
     "saas metrics",
     "b2b"
   ],
-  "logo": "https://revops.synchgtm.com/icon-512.png"
+  "logo": "https://revops.synchgtm.com/icon-512.png",
+  "license": "MIT"
 }
