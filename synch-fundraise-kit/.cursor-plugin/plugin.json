@@ -1,0 +1,21 @@
+{
+  "name": "synch-fundraise-kit",
+  "displayName": "Synch Fundraise Kit",
+  "description": "Helps a founder plan a venture round with published fundraising data: round terms, dilution, runway, investor list and deck, with the source behind every benchmark.",
+  "version": "0.2.0",
+  "author": {
+    "name": "Synch",
+    "email": "paul@synchgtm.com"
+  },
+  "homepage": "https://fundraise.synchgtm.com",
+  "repository": "https://github.com/paulvelich/synch-plugins",
+  "license": "MIT",
+  "keywords": [
+    "fundraising",
+    "venture capital",
+    "dilution",
+    "runway",
+    "startups"
+  ],
+  "logo": "https://fundraise.synchgtm.com/icon-512.png"
+}
