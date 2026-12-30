@@ -17,6 +17,16 @@
       "name": "synch-revops-benchmarks",
       "source": "synch-revops-benchmarks",
       "description": "Compares a B2B company's pipeline, sales team, SaaS and forecast numbers with published benchmarks, and names the report behind every figure."
+    },
+    {
+      "name": "synch-customer-success-benchmarks",
+      "source": "synch-customer-success-benchmarks",
+      "description": "Compares a B2B company's retention, renewals, customer success team and onboarding numbers with published benchmarks, and names the report behind every figure."
+    },
+    {
+      "name": "synch-fundraise-kit",
+      "source": "synch-fundraise-kit",
+      "description": "Helps a founder plan a venture round with published fundraising data: round terms, dilution, runway, investor list and deck, with the source behind every benchmark."
     }
   ]
 }
