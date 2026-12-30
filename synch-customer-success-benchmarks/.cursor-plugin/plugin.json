@@ -1,0 +1,21 @@
+{
+  "name": "synch-customer-success-benchmarks",
+  "displayName": "Synch Customer Success Benchmarks",
+  "description": "Compares a B2B company's retention, renewals, customer success team and onboarding numbers with published benchmarks, and names the report behind every figure.",
+  "version": "0.2.0",
+  "author": {
+    "name": "Synch",
+    "email": "paul@synchgtm.com"
+  },
+  "homepage": "https://success.synchgtm.com",
+  "repository": "https://github.com/paulvelich/synch-plugins",
+  "license": "MIT",
+  "keywords": [
+    "customer success",
+    "retention",
+    "renewals",
+    "churn",
+    "b2b"
+  ],
+  "logo": "https://success.synchgtm.com/icon-512.png"
+}
